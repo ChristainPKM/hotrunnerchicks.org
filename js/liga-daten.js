@@ -618,5 +618,58 @@ const veranstaltungen = [
         ]
       }
     ]
+  },
+  {
+    "tdfTurnierId": "26-12-009468",
+    "name": "Pokémon-Liga",
+    "datum": "01.12.2026",
+    "wertungen": [
+      {
+        "bezeichnung": "Wertung 2",
+        "ergebnisse": [
+          {
+            "spielerId": "P030",
+            "platz": 1
+          },
+          {
+            "spielerId": "P042",
+            "platz": 2
+          },
+          {
+            "spielerId": "P003",
+            "platz": 3
+          },
+          {
+            "spielerId": "P007",
+            "platz": 4
+          },
+          {
+            "spielerId": "P037",
+            "platz": 5
+          },
+          {
+            "spielerId": "P009",
+            "platz": 6
+          },
+          {
+            "spielerId": "P040",
+            "platz": 7
+          },
+          {
+            "spielerId": "P001",
+            "platz": 8
+          }
+        ]
+      },
+      {
+        "bezeichnung": "Wertung 1",
+        "ergebnisse": [
+          {
+            "spielerId": "P024",
+            "platz": 1
+          }
+        ]
+      }
+    ]
   }
 ];
