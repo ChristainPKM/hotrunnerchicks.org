@@ -245,6 +245,11 @@ const spielerListe = [
     "id": "P048",
     "name": "Elljot Schindhelm",
     "kategorie": "Senior"
+  },
+  {
+    "id": "P049",
+    "name": "Sebastian Thomä",
+    "kategorie": "Master"
   }
 ];
 
@@ -736,6 +741,152 @@ const veranstaltungen = [
           {
             "spielerId": "P035",
             "platz": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tdfTurnierId": "26-12-019727",
+    "name": "Pokémon-Liga",
+    "datum": "15.12.2026",
+    "wertungen": [
+      {
+        "bezeichnung": "Wertung 2",
+        "ergebnisse": [
+          {
+            "spielerId": "P007",
+            "platz": 1
+          },
+          {
+            "spielerId": "P009",
+            "platz": 2
+          },
+          {
+            "spielerId": "P041",
+            "platz": 3
+          },
+          {
+            "spielerId": "P018",
+            "platz": 4
+          },
+          {
+            "spielerId": "P012",
+            "platz": 5
+          },
+          {
+            "spielerId": "P001",
+            "platz": 6
+          },
+          {
+            "spielerId": "P030",
+            "platz": 7
+          },
+          {
+            "spielerId": "P042",
+            "platz": 8
+          },
+          {
+            "spielerId": "P037",
+            "platz": 9
+          },
+          {
+            "spielerId": "P002",
+            "platz": 10
+          },
+          {
+            "spielerId": "P003",
+            "platz": 11
+          },
+          {
+            "spielerId": "P040",
+            "platz": 12
+          }
+        ]
+      },
+      {
+        "bezeichnung": "Wertung 1",
+        "ergebnisse": [
+          {
+            "spielerId": "P035",
+            "platz": 1
+          },
+          {
+            "spielerId": "P024",
+            "platz": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tdfTurnierId": "26-12-022929",
+    "name": "Pokémon-Liga",
+    "datum": "22.12.2026",
+    "wertungen": [
+      {
+        "bezeichnung": "Wertung 2",
+        "ergebnisse": [
+          {
+            "spielerId": "P030",
+            "platz": 1
+          },
+          {
+            "spielerId": "P003",
+            "platz": 2
+          },
+          {
+            "spielerId": "P001",
+            "platz": 3
+          },
+          {
+            "spielerId": "P002",
+            "platz": 4
+          },
+          {
+            "spielerId": "P037",
+            "platz": 5
+          },
+          {
+            "spielerId": "P018",
+            "platz": 6
+          },
+          {
+            "spielerId": "P017",
+            "platz": 7
+          },
+          {
+            "spielerId": "P009",
+            "platz": 8
+          },
+          {
+            "spielerId": "P042",
+            "platz": 9
+          },
+          {
+            "spielerId": "P041",
+            "platz": 10
+          },
+          {
+            "spielerId": "P049",
+            "platz": 11
+          },
+          {
+            "spielerId": "P013",
+            "platz": 12
+          },
+          {
+            "spielerId": "P007",
+            "platz": 13
+          }
+        ]
+      },
+      {
+        "bezeichnung": "Wertung 1",
+        "ergebnisse": [
+          {
+            "spielerId": "P035",
+            "platz": 1
           }
         ]
       }
